@@ -129,3 +129,20 @@
 98. **Root cause analysis / RCA** — A structured investigation into why an incident occurred.
 99. **Action items** — Specific follow-up tasks, ideally assigned owners and deadlines.
 100. **Preventive measures** — Changes intended to reduce the likelihood or impact of future incidents.
+
+---
+
+## 11. Incident Response Process
+
+**Detect → Respond → Triage → Mitigate → Resolve → Learn**
+
+| Phase | What happens | Plain meaning |
+| --- | --- | --- |
+| **Detect** | An alert fires | "Something is broken." |
+| **Respond** | On-call engineer jumps in, picks a leader | "Someone is on it." |
+| **Triage** | Judge how bad it is and who is affected | "How serious is this?" |
+| **Mitigate** | Stop the pain fast — roll back or failover | "Make it work again, now." |
+| **Resolve** | Confirm the service is truly fixed and healthy | "It is really over." |
+| **Learn** | Write a blameless postmortem and assign action items | "How do we prevent this next time?" |
+
+**Key insight:** Mitigate comes before the real fix. Stop the bleeding first, then find the root cause during Learn.
