@@ -1,0 +1,74 @@
+
+1.Describe the biggest problem you have resolved in your previous role.
+
+ok:
+
+I will share two biggest problem which I resoveld.
+one is about font-ent UI refactor.
+one is about back-end concurrency issue.
+
+first, I share UI.
+
+it's about how to balance between data consistent and data loading time.
+
+when the http request finished, we use placehoder to block user.
+
+it's okay, beacause it can prevent user from making wrong decision or perform operation such as： 
+
+adding deleting ect base on unready（wrong） data that will cause unkonw issue.
+
+but once the request takes a long time. user cannot interact with ui for a long time. user may lose patient，even they think our ui stuck or broken then raise a customer tickets
+
+that is basic background about this refactor.
+
+
+Here is my solution:
+when the main data of page loaded. we hide placeholder in that case user don't waiting for a long time.
+yes it work well at beginning.
+but new issue is coming. 
+
+becuase the page data is not completely ready.  it will cause some index mismatch/misalignments.
+here is detail.
+
+image there is ten row items in table.
+1.each row item will trigger http request to fetch data to update row.
+2.we update each row items by rowindex.
+
+user may add or delete some row item even the ten reuqest is not finished.
+which will cuase orignal table index is added or sub.
+when sone one request done to update corresponding row base on original index which will cause update wrong row because we use old index.
+
+solution is simple:
+we don't depend on index to update row data instead of unique key. 
+the uniqe key can work well in this concurrency environment.
+
+should we think the root cuase it racing condition?
+
+
+
+
+---
+
+## Polished Version
+
+One of the biggest challenges I tackled in my previous role was refactoring a front-end UI to improve responsiveness without compromising data correctness.
+
+Originally, we displayed a loading overlay that blocked user interaction until all the data requests had completed. This prevented users from adding or deleting rows while the data was still loading, which could otherwise lead to incorrect operations.
+
+However, when the requests were slow, users had to wait a long time before they could interact with the page. Some thought the application had frozen or stopped working and raised support tickets.
+
+To improve the experience, I changed the page so that the loading overlay disappeared as soon as the main data was loaded, while the remaining requests continued in the background.
+
+This made the page usable sooner, but it exposed another problem: we were using row indices to apply asynchronous updates.
+
+For example, imagine a table with ten rows, where each row triggers a separate HTTP request to fetch additional data. If a user adds or deletes a row before those requests finish, the row indices can change. When a response arrives, updating the table using the original index can apply the data to the wrong row.
+
+I solved this by using a stable, unique identifier for each row instead of its index. This allowed us to update the correct row even when its position in the table changed.
+
+The result was a more responsive UI that could handle asynchronous row updates correctly. My main takeaway was that making a UI more responsive also requires checking assumptions about how asynchronous responses are matched to the current UI state.
+
+### Follow-up: Was This a Race Condition?
+
+Yes. It was a race condition between user actions that changed the table and asynchronous responses that updated it. More specifically, the update logic relied on a stale row index rather than a stable row identifier.
+
+Using stable IDs addressed the row-matching problem, but it does not solve every possible race condition. For example, handling responses for deleted rows or preventing older responses from overwriting newer data would require additional checks.
