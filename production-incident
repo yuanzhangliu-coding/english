@@ -146,3 +146,38 @@
 | **Learn** | Write a blameless postmortem and assign action items | "How do we prevent this next time?" |
 
 **Key insight:** Mitigate comes before the real fix. Stop the bleeding first, then find the root cause during Learn.
+
+---
+
+## 12. Containment, Mitigation, and Remediation
+
+These three words describe three stages of fixing a problem. Think of them like fighting a fire.
+
+| Word | Fire analogy | Incident meaning | One-word summary |
+| --- | --- | --- | --- |
+| **Containment** | Build a firebreak — stop it spreading | Stop the damage from getting worse | **stop spreading** |
+| **Mitigation** | Put out the flames — reduce the harm | Reduce user impact, even without a real fix | **reduce harm** |
+| **Remediation** | Rebuild what burned down | Fix the actual root cause permanently | **real fix** |
+
+### containment
+Stop the problem from spreading to other systems or more users. You haven't fixed anything yet — you've just drawn a wall around it.
+
+> "We **contained** the issue to the payment service — it didn't spread to checkout."
+> "The first priority is **containment**: isolate the affected servers before the data corruption spreads."
+
+### mitigation
+Reduce the impact on users, even without a permanent fix. Usually a rollback, a failover, or disabling a broken feature. Service is restored, but the real fix hasn't landed yet.
+
+> "We **mitigated** the incident by rolling back to the previous version."
+> "The issue has been **mitigated** — users can log in again, but the root cause is still under investigation."
+
+### remediation
+The permanent fix. The root cause is addressed so it won't happen again.
+
+> "**Remediation** is complete — the memory leak has been patched and deployed."
+> "The team is working on **remediating** the underlying database misconfiguration."
+
+### How they flow together
+> 1. We **contained** the blast radius by isolating the affected region.
+> 2. We **mitigated** the impact by failing over to the backup cluster — service was restored.
+> 3. **Remediation** took two more days: we fixed the root cause and added a monitoring alert to catch it earlier next time.
