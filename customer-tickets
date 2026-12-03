@@ -1,0 +1,97 @@
+# Handling Customer Tickets and Incidents
+
+A good customer-ticket process is not just about fixing a problem. It is about **taking ownership, keeping the customer informed, and confirming that the problem is resolved.**
+
+There is no single “perfect” process, but the following is a strong standard workflow.
+
+## 1. Understand: Ticket or Incident?
+
+- **Customer ticket:** A customer reports a problem, asks a question, or requests something.
+- **Incident:** An unplanned interruption or reduction in service quality—for example, an outage or a broken feature.
+
+A ticket can reveal an incident. If several customers report the same outage, link their tickets to **one incident** rather than investigating each separately.
+
+## 2. Standard Workflow
+
+**Receive → Acknowledge → Triage → Investigate → Resolve → Verify → Close → Learn**
+
+### Step 1: Receive and Record
+
+Create a ticket in the tracking system. Capture:
+
+- What happened and what the customer expected.
+- Affected product, environment, and time.
+- Error messages and reproduction steps.
+- Business impact: who is affected and what work is blocked.
+
+Ask only for information you need. Never request passwords or secrets.
+
+### Step 2: Acknowledge and Take Ownership
+
+Confirm that you received the report, identify the owner, and tell the customer when to expect an update.
+
+> “Thank you for reporting this. I’m taking ownership of your ticket. We’ll investigate the login failure and provide an update by 2 p.m. UTC.”
+
+**You can promise the next update even when you cannot promise a fix time.**
+
+### Step 3: Triage and Prioritize
+
+Assess **impact and urgency**, not just how strongly the customer complains.
+
+| Priority | Typical Example | Response |
+|---|---|---|
+| Critical | Widespread outage or serious data/security risk | Activate incident response immediately |
+| High | Major functionality blocked, no workaround | Urgent investigation and escalation |
+| Normal | Limited impact or a usable workaround | Standard support workflow |
+| Low | General question or minor issue | Routine handling |
+
+Exact priorities and response times should follow your organization’s SLA. Suspected security incidents need the security-response process.
+
+### Step 4: Investigate and Escalate
+
+- Review logs, recent changes, and known issues.
+- Reproduce the problem when possible.
+- Separate confirmed facts from assumptions.
+- Offer a safe workaround if available.
+- Escalate with a clear summary, impact, evidence, and actions already attempted.
+
+**Escalation should not mean abandoning ownership.** Keep one clearly identified person responsible for customer communication.
+
+### Step 5: Communicate Regularly
+
+Every update should answer:
+
+1. What do we know?
+2. What are we doing?
+3. When is the next update?
+
+> “We confirmed that the issue affects password-based login. The engineering team is investigating. SSO remains available as a workaround. Our next update will be at 3 p.m. UTC.”
+
+Send the promised update even if there is no new finding.
+
+### Step 6: Resolve and Verify
+
+Apply the fix or restore service, then test the affected customer workflow.
+
+For an incident, **restore service first** when possible; a permanent fix and root-cause investigation can follow.
+
+> “We deployed a fix and verified that login is working. Could you please confirm that you can access your account?”
+
+### Step 7: Close and Learn
+
+Summarize the issue, resolution, and any remaining actions. Confirm customer success—or follow a documented closure policy if they do not respond.
+
+For significant or recurring incidents:
+
+- Hold a blameless review.
+- Identify contributing causes.
+- Assign prevention actions with owners and deadlines.
+- Update documentation or the knowledge base.
+
+## 3. Standard vs. Good vs. Excellent
+
+- **Standard:** The ticket is tracked, prioritized, resolved, and closed.
+- **Good:** Ownership is clear, updates are timely, and the fix is verified.
+- **Excellent:** The customer does not need to chase you, handoffs preserve context, and recurring problems lead to prevention.
+
+**The simplest rule: own the issue, set expectations, communicate consistently, and verify the outcome.**
