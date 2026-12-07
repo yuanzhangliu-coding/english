@@ -1,20 +1,91 @@
 
+agile software development
+
+scrum kanban xp
+
+
+
+
 
 metric about agile software development.
 
 The purpose of metrics is about: 
 
-I know the concept and I have my own undstanding about it. I try to describe it in english.
 
-1.workflow run smoothly
+Got it. You already know Agile, so let’s skip the basics and focus on **Agile metrics**, grouped by what they’re actually measuring.
+
+They fall into four big buckets: delivery flow, quality, team health, and business outcome.
+
+### 1. Flow / delivery metrics (most common)
+- **Velocity**: story points completed per sprint. *Warning: team-specific, not for comparing teams.*
+- **Throughput**: number of work items (tickets, stories, features) finished in a period. Easier than points.
+- **Cycle time**: time from starting work to finishing it. Great for predictability.
+- **Lead time**: time from request/idea submission to delivery to user.
+- **WIP (Work in Progress)**: how many items are currently started. Used to spot bottlenecks.
+- **Flow efficiency**: value-added work time / total lead time. Shows how much time is wasted waiting.
+
+### 2. Quality metrics
+- **Defect escape rate**: bugs found by users vs bugs caught before release.
+- **Defect density**: defects per size of work (story point, line of code, feature).
+- **Rework ratio**: work that has to be redone.
+- **Mean time to recover / resolve (MTTR)**: how fast the team fixes incidents.
+- **Test coverage**: how much code is covered by automated tests (use carefully; coverage ≠ quality).
+
+### 3. Predictability & planning metrics
+- **Sprint commitment fulfillment**: how often the team hits what they planned.
+- **Forecast accuracy**: how close estimates are to actual cycle time.
+- **Variance**: the spread of cycle/lead times. Stable teams have lower variance.
+
+### 4. Team and process health metrics
+- **Sprint goal achievement rate**
+- **Escaped interruptions / unplanned work ratio**
+- **Team satisfaction / engagement (qualitative, often survey-based)**
+- **On-call burden, incident frequency**
+
+### 5. Business outcome metrics (the ones that matter most)
+These are not “Agile” per se, but Agile exists to move these:
+- Feature adoption rate
+- User satisfaction
+- Conversion, retention
+- Time-to-market for new capabilities
+
+A practical note: you don’t need all of them. A lean setup is often:
+> Lead time, cycle time, throughput, WIP, defect escape rate, and one business outcome.
+
+Which angle do you want to dive into? Whether it’s picking metrics for your team, or distinguishing vanity metrics vs actionable ones.
 
 
-2.product quanlity
-
-
-3.team health
-
-
-4.business outcome.
 
 1. adoption and satisfaction and retention
+
+## Common Agile software development metrics
+
+No single metric proves that a team is successfully using Agile. The interpretations below suggest possible causes; they do not prove them. A good result means progress toward the team's goals, not simply a higher number or faster delivery.
+
+| Category | Metric | What it measures | Poor result: what it might indicate | Good result: what it might indicate |
+|---|---|---|---|---|
+| Delivery | Lead time | Time from a request to delivery | Long → requests spend too much time waiting; prioritization or approval delays | Short → the team responds quickly to needs |
+| Delivery | Cycle time | Time from starting work to completing it | Long → large work items, blockers, dependencies, or rework | Short → smaller work items and smooth execution |
+| Delivery | Throughput | Number of work items completed per period | Low or declining → bottlenecks, interruptions, or increased complexity | Stable or increasing → consistent delivery capacity, if work sizes and quality are comparable |
+| Delivery | Work in progress (WIP) | Number of items currently being worked on | Too high → multitasking, overloaded people, and unfinished work | Controlled → focus and fewer queues |
+| Planning | Velocity | Story points completed per sprint | Unstable → changing capacity, unclear work, or inconsistent estimation; low alone is not bad | Stable → useful planning predictability; high alone does not mean success |
+| Planning | Sprint goal success rate | Percentage of sprints achieving their goals | Low → unrealistic goals, scope changes, dependencies, or unclear priorities | High → realistic planning and focus on shared goals |
+| Planning | Burndown / burnup charts | Remaining work or completed work over time | Stalled progress or repeated late completion → blockers, oversized tasks, or delayed updates | Steady progress → work is moving consistently; charts alone do not prove value |
+| Engineering | Deployment frequency | How often software is deployed to production | Infrequent → manual releases, large batches, or approval bottlenecks | Frequent, reliable → small changes and an effective release process |
+| Engineering | Change lead time | Time from a code commit to production | Long → slow reviews, testing, builds, or release queues | Short → an efficient path from code to production |
+| Quality | Change failure rate | Percentage of deployments causing production failures | High → weak testing, risky changes, or deployment problems | Low → reliable changes and effective quality controls |
+| Quality | Failed deployment recovery time | Time to recover from a failed deployment | Long → poor monitoring, difficult rollback, or unclear incident ownership | Short → effective detection, rollback, and incident response |
+| Quality | Escaped defects | Defects discovered after release | Many or severe → gaps in testing, requirements, or quality practices | Few and low-severity → effective prevention and validation |
+| Customer value | Customer satisfaction (CSAT) | How satisfied customers are | Low → unmet needs, usability problems, or unreliable service | High → customers generally feel their needs are met |
+| Customer value | Feature adoption rate | How many intended users use a feature | Low → limited usefulness, poor discoverability, or difficult onboarding | High among intended users → the feature is relevant and usable |
+| Business value | Business outcome metrics | Results such as conversion, retention, or cost reduction | Missing targets → delivered work may not solve the business problem | Improving toward targets → work is contributing to desired outcomes |
+| Team health | Team satisfaction | How team members feel about their work | Low → frustration, overload, unclear direction, or collaboration problems | High → a healthier working environment |
+| Team health | Psychological safety | Whether people feel safe raising concerns and admitting mistakes | Low → people may hide mistakes, avoid questions, or withhold feedback | High → people can raise concerns, learn, and disagree openly |
+| Sustainability | Overtime / workload | Whether the team's working pace is sustainable | Persistent overtime → overcommitment, understaffing, or frequent emergencies | Sustainable workload → healthier planning and a maintainable pace |
+
+### How to use these metrics
+
+- Read metrics together: shorter cycle time, low failure rates, and better customer outcomes provide stronger evidence of success than speed alone.
+- Track trends over time rather than judging one sprint in isolation.
+- Use metrics to support learning and improvement, not to punish people.
+- Velocity is a planning tool within one team, not a measure for comparing teams or judging productivity.
