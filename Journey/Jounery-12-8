@@ -1,0 +1,97 @@
+## 1. Original version
+
+Today is wen'tuesday. the weather is cloudy，and temperature becomming colder and colder.
+let's do a single or brief daily recording about my life and work.
+
+nothing special happend in this day. 
+it's very normal and common day, get up dan get work and offwork
+
+1.my body is a litte uncomfortable. my throat feel pain when I swallow water.
+
+2.something good in my study and growing. I starting think something in english.
+
+3.today I mark one bug as won't fixed, because it's edge case.
+the root cause is that one single word too long make the horizontal scroll bar appear，the qa expected behaviour is that it should disappear.
+finally the qa canceled the bug tickets.
+
+4.keepp learning english. first level is can express myself. even there is some wrong or error in my expression.
+we can improve it step by step.
+
+
+## 2. Polished version
+
+Today is Tuesday. The weather is cloudy, and it is getting colder and colder.
+Here is a brief journal entry about my life and work.
+
+Nothing special happened today. It was an ordinary day: I got up, went to work, and finished work.
+
+1. I am feeling a little unwell. My throat hurts when I swallow water.
+
+2. I have made some progress in my learning and personal growth: I am starting to think in English.
+
+3. Today, I marked a bug as "Won't Fix" because it was an edge case. The root cause was that a single, very long word caused a horizontal scrollbar to appear. The QA tester expected the scrollbar not to appear. In the end, the QA tester canceled the bug ticket.
+
+4. I will keep learning English. My first goal is to be able to express myself, even if I make mistakes. I can improve step by step.
+
+## 3. Natural version
+
+It's Tuesday today. It's cloudy, and it's getting colder and colder.
+Here's a quick update on my day.
+
+Nothing much happened. It was just a regular day—I got up, went to work, and finished up for the day.
+
+1. I'm feeling a bit under the weather. My throat hurts when I swallow, even when I'm just drinking water.
+
+2. One good thing: I'm starting to think in English. That feels like progress!
+
+3. At work, I marked a bug as "Won't Fix" because it was an edge case. A really long word was making a horizontal scrollbar appear, but the QA tester expected no scrollbar. In the end, they canceled the ticket.
+
+4. I'll keep working on my English. For now, I just want to be able to express myself, even if I make mistakes. I'll get better little by little.
+
+## 4. Vocabulary notes
+
+### Ordinary, common, normal, regular, usual
+
+| Word | Main meaning | 中文 | Example |
+| --- | --- | --- | --- |
+| ordinary | Not special or unusual | 普通的，平凡的 | It was an ordinary day. |
+| common | Found widely or happens often | 常见的，普遍的 | Coughs are common in winter. |
+| normal | Expected; not abnormal in a particular situation | 正常的，符合预期的 | It's normal for NBA players to dunk. |
+| regular | Repeated with a consistent pattern; also ordinary or standard in some contexts | 有规律的；普通的 | I get regular exercise. / It was just a regular day. |
+| usual | Typical for a particular person or situation | 通常的，惯常的 | This is my usual bar. |
+
+- **Ordinary people** means people who are not especially remarkable, famous, or powerful. It does not simply refer to shared human abilities such as eating or running.
+- For a day when nothing special happened, say **an ordinary day**, **a normal day**, or **a regular day**, not **a common day**.
+- **Regular** does not require an exact time slot. **I exercise regularly** means I exercise consistently, not necessarily at the same time every day.
+
+### Usual, usually, often
+
+- **Usual** is an adjective: **This is my usual bar.**（这是我常去的酒吧。）
+- **Usually** is an adverb meaning "on most occasions" or "as a normal habit": **I usually go to this bar after work.**（下班后，我一般都会去这家酒吧。）
+- **Often** is an adverb meaning "many times": **I often go to this bar after work.**（下班后，我经常去这家酒吧。）
+- **Usually** emphasizes your typical habit; **often** emphasizes frequency, without necessarily making it your default.
+- Say **I usually go**, not **I usual go**. Use **after work** for “下班后.”
+
+### Hurt and pain
+
+When describing physical discomfort, **hurt** is usually a verb, and **pain** is usually a noun.
+
+| Word | Usage | Example |
+| --- | --- | --- |
+| hurt | A body part hurts, or an action hurts | My throat hurts. / It hurts when I swallow. |
+| pain | Have or feel pain in a body part | I have pain in my throat. / I feel pain when I swallow. |
+
+- Verb forms: **hurt → hurt → hurt**. Present tense: **My throat hurts.** Past tense: **My throat hurt yesterday.**
+- Say **My throat hurts** or **I feel pain in my throat**, not **My throat feels pain**.
+
+### “我一吞口水，嗓子就痛”
+
+> **My throat hurts whenever I swallow.**
+
+This is the most natural everyday expression. English usually does not need to specify saliva here.
+
+To emphasize “连吞口水都痛”:
+
+> **My throat hurts even when I swallow saliva.**
+
+**Saliva** means “口水.” **Swallow water** means “咽下水,” not “吞口水.” The intended meaning of the throat sentence in this journal is pain when swallowing saliva, not specifically when drinking water.
