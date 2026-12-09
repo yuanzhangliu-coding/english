@@ -227,3 +227,21 @@ Ask these questions:
 > Distributed systems introduce two core technical challenges: maintaining consistency across machines and handling slow or unreliable network communication. They also increase operational complexity.
 
 **The central trade-off:** distribution can provide greater capacity and resilience, but you must manage unreliable communication and coordination between machines.
+
+
+Instead of running everything on one server, work is spread across many nodes. This provides:
+
+Scalability — add more nodes to handle more load
+Fault tolerance — if one node fails, others continue
+High availability — no single point of failure
+Performance — requests can be handled in parallel
+
+
+What does belong in a distributed systems discussion:
+
+Node coordination & communication
+CAP theorem & consistency models
+Fault tolerance & replication
+Consensus algorithms (Raft, Paxos)
+Distributed transactions
+Clock synchronization & ordering of events
