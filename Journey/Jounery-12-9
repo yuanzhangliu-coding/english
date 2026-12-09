@@ -1,0 +1,122 @@
+# 1. Original version
+
+Today is wednesday，temperature is about 10-15 degree. colder in the morning and evening。 warning in the noon. it's half sunny-I gusess you can get my point.
+ok, let's keep recording our daily life and work.
+
+1. my throrat sitll hurt and uncomfortable. I pick some chinese medical( actually I don't trust this kind of mecial).
+I eat something twice. still don't take effect.
+
+2.for work. a lot task stuck due to the pipeline of github action is temporary stopped, because the security issue.
+may you don't know that our company recently suffer some serveity security issue.
+some attacker stole enterprise version github token then joined the team. then download the source code change change it and deploy it into our production environment。
+the business impact is not very big， only few customer run into this problem. actually I don't know all the detail about this things. because the compnay don't inform this to us.  I already finished the task which I can do and test it in local. not complete it, we still waiting the result of piepline.
+
+we hold a sprint plan meemint. it's short . becuase we don't have too many taks to plan.
+then I pick up some security task.
+I will check the issue which report by github. try to fix it.
+only two way to fix it.
+firstly we should identify it。
+1.upgrade latest version
+2.mark it as won't fix.
+
+that is all from side.
+
+# 2. Corrected and polished version
+
+Today is Wednesday, and the temperature is around 10–15°C. It’s colder in the morning and evening and warmer at noon. It’s partly sunny—I guess you know what I mean.
+
+Okay, let’s keep recording my daily life and work.
+
+## 1. Health
+
+My throat still hurts and feels uncomfortable. I got some traditional Chinese medicine, although I don’t really trust this kind of treatment. I’ve taken it twice, but it hasn’t helped yet.
+
+## 2. Work
+
+A lot of tasks are blocked because our GitHub Actions pipelines have been temporarily suspended due to a security incident.
+
+You may not know that our company recently experienced a serious security incident. An attacker stole a GitHub Enterprise token, joined the team, downloaded and modified the source code, and deployed the modified code to our production environment.
+
+The business impact wasn’t very large, and only a few customers were affected. However, I don’t know all the details because the company hasn’t shared them with us.
+
+I’ve finished everything I can do locally and tested my changes. However, the tasks aren’t fully complete because we’re still waiting for the pipelines to run.
+
+We held a sprint planning meeting. It was short because we didn’t have many tasks to plan.
+
+Afterward, I picked up some security tasks. I’ll review the issues reported by GitHub and try to address them. First, we need to investigate each issue. Then, there are two options:
+
+1. Upgrade the affected dependency to the latest version.
+2. Mark the issue as “won’t fix.”
+
+That’s all from me today.
+
+# 3. Natural version
+
+It’s Wednesday today, and it’s around 10–15°C. The mornings and evenings are chilly, but it warms up around midday. We’ve had a bit of sunshine—not completely sunny, but you get the idea.
+
+Anyway, here’s today’s update on life and work.
+
+## Health
+
+My throat is still sore. I got some traditional Chinese medicine, even though I’m honestly a bit skeptical about it. I’ve taken it twice so far, but it hasn’t made much difference yet.
+
+## Work
+
+A lot of our work is on hold because the GitHub Actions pipelines have been paused following a security incident.
+
+Apparently, an attacker stole a GitHub Enterprise token and used it to join our team. They then downloaded our source code, modified it, and deployed it to production.
+
+As far as I know, the business impact was fairly limited, and only a few customers were affected. That said, I don’t have the full picture—the company hasn’t shared all the details with us.
+
+I’ve done everything I can locally and tested my changes, but I can’t finish the tasks until the pipelines are running again.
+
+We also had a quick sprint planning meeting. There wasn’t much to discuss since we didn’t have many tasks to plan.
+
+After that, I picked up a few security tasks. I’ll look into the issues GitHub flagged and figure out how to handle them. Once we’ve assessed each one, we’ll either upgrade the affected dependency or mark the issue as “won’t fix.”
+
+That’s it for today.
+
+# 4. 原版评价与学习重点
+
+## 综合评分：5/10
+
+按日常英语日记标准进行的主观评价，不代表正式考试成绩。
+
+| 维度 | 评分 | 简评 |
+|---|---|---|
+| 内容与表达 | 7/10 | 内容具体，能描述生活和较复杂的工作事件 |
+| 结构与连贯性 | 6/10 | 有分段和顺序，但部分衔接不自然 |
+| 语法 | 4/10 | 时态、主谓一致、冠词和单复数错误较多 |
+| 用词与搭配 | 4/10 | 有中文直译和词性混淆 |
+| 拼写与标点 | 4/10 | 拼写、大小写和标点需要检查 |
+
+总体评价：基本能传达意思，但读者需要推测部分表达。主要问题不是缺少内容，而是英文句型和搭配还不够熟练。
+
+## 常见问题
+
+| 问题 | 原文示例 | 建议表达 |
+|---|---|---|
+| 拼写与大小写 | `wednesday`、`throrat`、`sitll`、`becuase` | `Wednesday`、`throat`、`still`、`because`；句首和 `I` 要大写 |
+| 主谓一致 | `My throat still hurt.` | `My throat still hurts.` |
+| 过去时 | `We hold a sprint plan meemint.` | `We held a sprint planning meeting.` |
+| 单复数与数量表达 | `a lot task`、`only two way`、`only few customer` | `a lot of tasks`、`only two ways`、`only a few customers` |
+| 中文直译与搭配 | `eat`（吃药）、`test it in local`、`waiting the result` | `take medicine`、`test it locally`、`wait for the result` |
+| 词性与用词 | `Chinese medical`、`warning in the noon` | `traditional Chinese medicine`、`warmer at noon` |
+| 情态动词 | `may you don't know` | `You may not know` 或 `Maybe you don't know` |
+| 被动语态与完整谓语 | `the issue which report by GitHub`、`a lot task stuck` | `the issues reported by GitHub`、`a lot of tasks are blocked` |
+| 句子边界 | 用句号分开主句和 `because` 从句，或反复使用 `then` | 把原因接在主句后；较长的事件描述拆成几个完整短句 |
+
+## 优先练习的三点
+
+1. **写短而完整的句子**：检查每句是否有主语和完整谓语。
+2. **明确时间线**：过去发生的事用过去时（`We held a meeting.`）；现在的状态用现在时（`My throat still hurts.`）；到现在已完成的事可用现在完成时（`I've finished my local testing.`）。
+3. **写完检查拼写和固定搭配**：重点积累完整短语，而不只是单词。
+
+值得记住的表达：
+
+- `take medicine` — 吃药
+- `It hasn't helped yet.` — 还没起作用
+- `test locally` — 在本地测试
+- `wait for the pipeline to run` — 等待流水线运行
+- `upgrade to the latest version` — 升级到最新版本
+- `That's all from me today.` — 今天我这边就这些
