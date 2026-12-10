@@ -16,4 +16,3 @@ recent topic I pland to do it?
 3.customer incident
 
 4.developer on call
-
