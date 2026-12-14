@@ -1,0 +1,98 @@
+# 1. Original Version
+
+Date: December 14th, Monday. temperature is around 1-5。 very cold.
+
+1.I forget to write my journey on december 13th and 12th.
+
+2.The weather become colder and colder. I start to wear my thick coat and warm clothes.
+
+I am not quick often describe date, temperature and weather, so I pick some good and fit words to express them.
+
+let's back to our main topic today.
+
+firsty is your daily update in the standup.
+
+some service of githbub will scan the dependency of project to identity the package which may includes some potential security issue.
+
+I have collected the high and critical issues whose reported by githhub.
+
+I have already figure out it and work out a solution for this  issue.
+
+usually there are two options.
+
+option 1 : mark it as won't fix in svm system
+
+option 2 :upgrade the it into latest version, because cann't fix issue which detected in third party.
+
+the above description may disorder and unclear.
+
+I will give you a brife and clear explaination about.
+our project use a lot of third party dependency .
+security team regularly sacn the dependencies to identify some potential issue.
+we can get scanning result from github or SVM system.
+we check it one by one.
+
+1.if our system won't suffer this think of potential security issue. we mark it as won't fix,
+because we use this package but we don't use it's part which codes contains security issue.
+
+2.other way upgrade the latest version which already resolve the security issue.
+
+
+
+
+
+
+# 2. Corrected and Polished Version
+
+Date: Monday, December 14th. The temperature is around 1–5°C. It is very cold.
+
+1. I forgot to write in my journal on December 12th and 13th.
+
+2. The weather is getting colder and colder. I have started wearing my thick coat and warm clothes.
+
+I am not very used to describing dates, temperatures, and weather in English, so I have chosen some suitable words and expressions to describe them.
+
+Let's get back to today's main topic: my daily update at the stand-up meeting.
+
+GitHub provides services that scan project dependencies to identify packages with potential security vulnerabilities.
+
+I have collected the high- and critical-severity vulnerabilities reported by GitHub. I have already investigated them and identified ways to address them.
+
+Usually, there are two options:
+
+1. Mark the vulnerability as "Won't Fix" in the SVM system if it does not affect our application.
+2. Upgrade the affected dependency to a newer version that fixes the vulnerability, since we generally cannot fix issues in third-party code ourselves.
+
+The explanation above may be a little disorganized and unclear, so here is a brief, clearer explanation:
+
+Our project uses many third-party dependencies. The security team regularly scans them to identify potential vulnerabilities. We can view the scan results in GitHub or the SVM system, and we review each finding individually.
+
+1. If a vulnerability does not affect our application, we mark it as "Won't Fix." For example, we may use the package without using the functionality that contains the vulnerable code.
+2. Otherwise, we upgrade the dependency to a version in which the vulnerability has already been fixed.
+
+# 3. Natural Version
+
+Monday, December 14th. It's very cold today, with temperatures around 1–5°C.
+
+I forgot to write in my journal on December 12th and 13th. It's getting colder, so I've started wearing my thick coat and warmer clothes.
+
+I'm still getting used to talking about dates, temperatures, and the weather in English, so I've picked out a few useful expressions to practice.
+
+Now, on to today's main topic: how to give my update in the daily stand-up.
+
+Here's how I would say it:
+
+"I've reviewed the high- and critical-severity vulnerabilities reported by GitHub and identified how to handle them. For each finding, we check whether it affects our application. If we don't use the vulnerable functionality, we mark it as 'Won't Fix' in SVM. Otherwise, we upgrade the dependency to a version that includes a fix."
+
+To explain the process in a little more detail, our project relies on a lot of third-party dependencies. The security team scans them regularly, and we review the findings in GitHub or SVM one by one.
+
+Using a package with a known vulnerability doesn't necessarily mean our application is affected. If we don't use the vulnerable functionality, we can mark the finding as "Won't Fix." If we are affected, we generally need to upgrade to a fixed version rather than try to fix the third-party code ourselves.
+
+
+
+
+
+
+
+
+

@@ -16,3 +16,10 @@ recent topic I pland to do it?
 3.customer incident
 
 4.developer on call
+
+
+1.keep original version
+2.corrected and polished version
+3.nature version
+
+and write it into original file.

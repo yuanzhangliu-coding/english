@@ -1,0 +1,12 @@
+{
+  "[markdown]": {
+    "editor.wordBasedSuggestions": "off",
+    "editor.quickSuggestions": false,
+    "editor.inlineSuggest.enabled": false
+  },
+  "[plaintext]": {
+    "editor.wordBasedSuggestions": "off",
+    "editor.quickSuggestions": false,
+    "editor.inlineSuggest.enabled": false
+  }
+}
