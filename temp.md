@@ -21,5 +21,6 @@ recent topic I pland to do it?
 1.keep original version
 2.corrected and polished version
 3.nature version
+4.write down your comments or good words or phase to express it in that scenario.
 
 and write it into original file.

@@ -1,12 +1,20 @@
 {
   "[markdown]": {
     "editor.wordBasedSuggestions": "off",
-    "editor.quickSuggestions": false,
+    "editor.quickSuggestions": {
+      "comments": "off",
+      "strings": "off",
+      "other": "off"
+    },
     "editor.inlineSuggest.enabled": false
   },
   "[plaintext]": {
     "editor.wordBasedSuggestions": "off",
-    "editor.quickSuggestions": false,
+    "editor.quickSuggestions": {
+      "comments": "off",
+      "strings": "off",
+      "other": "off"
+    },
     "editor.inlineSuggest.enabled": false
   }
 }
