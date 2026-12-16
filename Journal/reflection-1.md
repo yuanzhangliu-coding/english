@@ -177,3 +177,147 @@ The next day, use those three patterns in new sentences. Review them again after
 Track whether the same mistakes return—not just how many journal entries you write.
 
 **Your goal is not a perfect AI-polished journal. It is being able to produce the improved language yourself, without looking at the correction.**
+
+---
+
+## 4. Countable and uncountable nouns — 可数名词与不可数名词
+
+### A. Definition 定义
+
+**A countable noun names something we can count as separate items.**
+可数名词表示可以作为独立个体来数的事物，通常有单数（singular）和复数（plural）形式。
+
+- one book → two books
+- a mistake → a few mistakes
+- a task → many tasks
+- 不规则复数：one child → two children（不一定都加 -s）
+
+**An uncountable noun names something we do not normally count as separate items.**
+不可数名词表示英语通常不作为独立个体来数的东西，例如物质、整体或抽象概念。
+
+- water（水）, money（钱）, information（信息）
+- advice（建议）, homework（家庭作业）, progress（进步）
+- 在这些含义下，不直接用 a/an 或数字，通常也没有复数形式。
+
+**不可数不等于现实中无法计量，而是英语通常不直接数这个名词所表示的东西。**
+
+### B. Why does English distinguish them? 为什么英语要区分？
+
+这个区别帮助表达：我们关注的是独立个体的“数量”，还是某种东西的“量”。它也影响限定词、名词形式和主谓一致。
+
+- **How many apples?** 有几个苹果？→ 独立个体
+- **How much water?** 有多少水？→ 物质的量
+
+中文也通过量词表达数量：三本书、三杯水。英语可以直接说 **three books**，但通常需要说 **three glasses of water**。
+
+不过，可数性也取决于英语的习惯，不能完全靠中文或现实逻辑判断：
+
+- **some advice**（advice 不可数）
+- **three suggestions**（suggestion 可数）
+
+两者都可以表示“建议”，但语法不同。学习名词时，要一起记住它在相应含义下的可数性。
+
+### C. Basic grammar rules 基本语法规则
+
+| Rule 规则 | Countable 可数 | Uncountable 不可数 |
+| --- | --- | --- |
+| a/an | a book, an apple | 不说 a water 或 an advice |
+| 数字 | two books | two bottles of water，而不是直接数 water |
+| many / much | many mistakes | much time |
+| a few / a little | a few tasks | a little progress |
+| some | some books | some water |
+| a lot of | a lot of tasks | a lot of work |
+| 作主语时的动词 | The book is useful. / The books are useful. | The information is useful. |
+
+**单数可数名词通常需要限定词（determiner）：a/an, the, my, this 等。**
+
+- Incorrect: I bought book.
+- Correct: I bought **a book**.
+- Correct: This is **my book**.
+
+复数可数名词和不可数名词在泛指时可以不加冠词：
+
+- **Books are useful.** 书很有用。
+- **Water is important.** 水很重要。
+
+不可数名词也可以用 the、my、this 等来限定：
+
+- **The advice you gave me was helpful.** 你给我的建议很有帮助。
+
+日常肯定句中，**a lot of** 往往比单独用 much 更自然：
+
+- I have **a lot of work** today.
+- I don't have **much time**.
+- Do you have **much homework**?
+
+### D. A few vs. few; a little vs. little
+
+| Expression | Use with | Meaning |
+| --- | --- | --- |
+| a few | 复数可数名词 | 有一些 |
+| few | 复数可数名词 | 很少，几乎没有 |
+| a little | 不可数名词 | 有一点 |
+| little | 不可数名词 | 很少，几乎没有 |
+
+- **I have a few ideas.** 我有一些想法。
+- **I have few ideas.** 我没什么想法。
+- **I have a little time.** 我还有一点时间。
+- **I have little time.** 我几乎没有时间了。
+
+### E. How to count uncountable nouns 如何表达不可数名词的数量
+
+Use a unit or container（使用单位或容器）：
+
+- a glass of water → two glasses of water
+- a bottle of milk → three bottles of milk
+- a piece of advice → two pieces of advice
+- a piece of information → three pieces of information
+
+我们数的是 **glasses, bottles, pieces**。复数变化发生在单位上，不是 water、advice 或 information 上。
+
+- **One bottle of water is enough.**
+- **Two bottles of water are enough.**
+
+### F. The meaning can change countability 可数性可能随含义变化
+
+同一个名词，在不同含义或观察角度下，可以是可数或不可数。
+
+| Example | Explanation |
+| --- | --- |
+| I bought **a cake**. | 可数：一个完整的蛋糕 |
+| I ate **some cake**. | 不可数：一定量的蛋糕 |
+| I feel **some pain** when I swallow. | 不可数：一般的疼痛感 |
+| I felt **a sharp pain** in my throat. | 可数：一阵具体的刺痛 |
+
+点餐时，**two coffees / two waters** 可以表示“两杯咖啡 / 两杯或两瓶水”，用饮品名称代指份数。
+
+### G. Examples for my journal 日记中的应用
+
+> I made **a few mistakes**, but I made **a little progress**.
+> 我犯了一些错误，但也取得了一点进步。
+
+> I finished **two tasks** and did **some work** on a bug.
+> 我完成了两项任务，也处理了一个 bug 的部分工作。
+
+> I have **a sore throat**. I feel **some pain** when I swallow.
+> 我嗓子痛。吞咽时会感到疼痛。
+
+### H. Common mistakes and a quick check 常见错误与自查
+
+| Incorrect | Correct |
+| --- | --- |
+| an advice | some advice / a piece of advice |
+| many informations | a lot of information |
+| a few progress | a little progress |
+| two task | two tasks |
+| The information are useful. | The information is useful. |
+
+写作时检查：
+
+1. **What does this noun mean here?** 这个名词在这里是什么意思？是可数还是不可数？
+2. 如果是单数可数名词，是否需要 a/an、the、my 等限定词？
+3. 如果是复数可数名词，复数形式是否正确？
+4. 是否选对了 many/much、a few/a little？
+5. 主语与动词是否一致：a task **is** / tasks **are** / work **is**？
+
+**Memory rule: a few mistakes · a little progress · many tasks · much time.**
