@@ -1,0 +1,179 @@
+1.单复数
+
+2.冠词
+
+3.时态
+
+---
+
+# Feedback on my original journal entries: December 7–15
+
+## Overall comments
+
+This feedback is based on the original versions of the nine entries from December 7–15, not the AI rewrites.
+
+Your ideas are usually clear. Your biggest challenge is making basic sentence patterns automatic—not learning more difficult vocabulary. Your original reflection already identifies three important areas correctly: plurals, articles, and tense.
+
+## 1. Mistakes you frequently make
+
+### A. Tense: mixing past events with present verbs
+
+This appears across several entries.
+
+| Your original wording | Correction |
+| --- | --- |
+| “I renew my driver license” — `12-11` | “I renewed my driver’s license.” |
+| “I clean up my house and wash some clothes” — `12-13` | “I cleaned my house and washed some clothes.” |
+| “we hold a sprint plan meemint” — `Journal-12-9` | “We held a sprint planning meeting.” |
+
+**How to fix it:** Before writing, decide what time you are describing.
+
+- Completed event: “I worked on a bug yesterday.”
+- Current state: “The bug is still unresolved.”
+- Habit: “I review security issues every week.”
+- Completed work relevant now: “I have finished testing, so it’s ready for review.”
+
+You can use different tenses in one entry, but the change should reflect a change in time.
+
+**Practice:** Describe yesterday using five verbs: went, had, worked, finished, took.
+
+### B. Verb structure: missing or incorrect verb forms
+
+| Your original wording | Correction |
+| --- | --- |
+| “I should spending more time” — `Journal-12-7` | “I should spend more time.” |
+| “it will takes” — `Journal-12-7` | “It will take…” |
+| “I starting think” — `12-8` | “I am starting to think…” |
+| “I have already figure out it” — `12-14` | “I have already figured it out.” |
+
+**Learn these patterns as complete structures:**
+
+- should / can / will + base verb: should spend, can express, will take
+- am / is / are + -ing: “I am learning.”
+- have / has + past participle: “I have finished.”
+- ask someone to + verb: “I ask AI to correct my writing.”
+
+Avoid adding “am” before an ordinary present-tense verb:
+
+- Incorrect: “I am express my thoughts.”
+- Correct: “I express my thoughts.”
+- Correct: “I am expressing my thoughts.”
+
+### C. Singular/plural nouns and subject–verb agreement
+
+| Your original wording | Correction |
+| --- | --- |
+| “a lot task” — `Journal-12-9` | “a lot of tasks” |
+| “only two way” — `Journal-12-9` | “only two ways” |
+| “many company” — `Journal-12-10` | “many companies” |
+| “our project use” — `12-14` | “Our project uses…” |
+| “every day look” — `12-12` | “Every day looks…” |
+
+**How to fix it:**
+
+- many / a few / two + plural noun: many tasks, a few mistakes, two checkups
+- much / a little + uncountable noun: much time, a little practice
+- In the simple present, he / she / it / a singular noun usually takes an -s verb.
+
+Practice this contrast:
+
+> Our project uses this package.
+> Our projects use this package.
+
+### D. Articles: missing “a/an/the” or choosing the wrong one
+
+| Your original wording | Correction |
+| --- | --- |
+| “it's ordinary day” — `12-12` | “It was an ordinary day.” |
+| “an reservation” — `12-11` | “a reservation” |
+| “an corrected version” — `12-15` | “a corrected version” |
+| “upgrade latest version” — `Journal-12-9` | “upgrade to the latest version” |
+
+**How to fix it:** Whenever you use a singular countable noun, check whether it needs a/an, the, my, this, or another determiner.
+
+- a/an: one nonspecific thing—“a task,” “an issue”
+- the: something identifiable—“the issue reported by GitHub”
+- Choose a/an by sound, not spelling.
+
+Memorize: a journal entry, an ordinary day, a corrected version, the latest version.
+
+### E. Word choice and unnatural combinations
+
+| Your original wording | Better expression |
+| --- | --- |
+| “write journey” — several entries | “write a journal entry” |
+| “get addressed” — `12-12` | “get dressed” |
+| “an nature version” — `12-15` | “a natural version” |
+| “eat” medicine — `Journal-12-9` | “take medicine” |
+| “test it in local” — `Journal-12-9` | “test it locally” |
+| “waiting the result” — `Journal-12-9` | “waiting for the result” |
+
+**How to fix it:** Learn phrases, not isolated words.
+
+For your daily topics, build a small phrase bank:
+
+- keep a journal
+- take care of my baby
+- do the laundry
+- give a stand-up update
+- investigate an issue
+- upgrade a dependency
+- learn from my mistakes
+
+Use three of these in your next entry.
+
+### F. Incomplete sentences and overly long sentences
+
+Examples:
+
+- “temperature becomming colder and colder” — `12-8`
+  → “It is getting colder and colder.”
+- “the above description may disorder and unclear” — `12-14`
+  → “The explanation above may be disorganized and unclear.”
+
+Some journal fragments, such as “Nothing special,” are acceptable informally. But full sentences are better when your goal is grammar practice.
+
+**How to fix it:** Start with one main idea per sentence.
+
+> I reviewed the issue. It does not affect our application. I marked it as “Won’t Fix.”
+
+Once these structures are reliable, combine them:
+
+> I marked the issue as “Won’t Fix” because it does not affect our application.
+
+### G. Repeated spelling and capitalization mistakes
+
+Examples include happend, becuase, compnay, english, and lowercase weekday names.
+
+Correct forms:
+
+> happened · because · company · English · Tuesday · Saturday
+
+**How to fix it:** Keep a personal list of recurring misspellings. Before using a spellchecker, try to catch them yourself. Some problems, such as journey/journal, require checking meaning—not just spelling.
+
+## 2. What to prioritize
+
+Don’t try to fix everything at once.
+
+1. First: complete sentences and correct verb structures.
+2. Next: tense consistency and subject–verb agreement.
+3. Then: articles, plurals, and natural phrases.
+4. Every time: a quick spelling check.
+
+There is already evidence of learning: in `12-13`, you correctly used “catching up on the journal entry” and “got dressed.” However, that same entry still mixes got/drove with eat/clean/wash. Your next step is consistency.
+
+## 3. A practical 15-minute daily routine
+
+| Time | Action |
+| --- | --- |
+| 5 minutes | Write 5–8 sentences without AI help. |
+| 2 minutes | Check verbs, tense, articles, and plurals yourself. |
+| 3 minutes | Get feedback; choose only three corrections to study. |
+| 3 minutes | Hide the corrected version and rewrite those sentences from memory. |
+| 2 minutes | Say the same ideas aloud in your own words. |
+
+The next day, use those three patterns in new sentences. Review them again after three days and one week.
+
+Track whether the same mistakes return—not just how many journal entries you write.
+
+**Your goal is not a perfect AI-polished journal. It is being able to produce the improved language yourself, without looking at the correction.**
