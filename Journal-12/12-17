@@ -1,0 +1,267 @@
+# December 17 — Deployment Failure and Dependency Conflict
+
+## 1. Original Version
+
+keep writing a diary.
+only update improtant things
+
+we use STAR to express it.
+
+situation:
+
+The product service crashed when we run this service in deployment pipeline.
+which will block our pipeline to deploy our service into dev environment.
+our deployment process is from dev,test to prod.
+The luck of unfortunate is it don't affect our production environment. no any business impact take place.
+
+Task:
+ I check the error logs carefully. 
+ I think it related to our codes change yesterday, But I cannot figure out the root cuase in a shrot time.
+ And almost reach out the time off work. we don't take too much efforts at this moment.
+ So we just rolled back the codes change of PR。finally it work well. we plan to debug it tomorrow.
+
+today:
+AI is real a supperpower tool.
+I give the context of project and paste the error logs to AI.
+The give ous the root cause and solution.
+it's a version incompatible issue. two different package bring the two same sub-package with different version.
+the maven selected the one which dependency path was shorter. which cause some class missing in parent package.
+the class loaded failed. and some beans injected failed. finally result in application startup failed.
+we just revert PRs and quit the version upgrade. keep it as original.
+
+
+actually we don't follow the STAR model. we just follow the sequence of event happened.
+
+result：
+The service resratrup again and work well.
+
+Post-mortem.
+
+it's a startup issue. why cannot we detect it in local or UT/IT phase?
+because the application initial the class of package only when you run the application with clould profile.
+we load the local profile when we run application in local environment。
+we load the integration profile when we run UT/IT.
+that issue only take place when run application in cloud environment.
+so we cannot catch it in early phase.
+
+## 2. Corrected and Polished Version
+
+Keep writing a diary, focusing only on important events.
+
+I intended to use the STAR framework to describe this incident, but I ended up presenting the events in chronological order instead.
+
+### Situation
+
+The product service crashed when we tried to start it during the deployment pipeline. This blocked deployment to the development environment. Our deployment process moves from development to testing and then to production. Fortunately, the issue did not affect production, so there was no business impact.
+
+### Initial Investigation and Rollback
+
+I checked the error logs carefully and suspected that the issue was related to the code changes we had made the previous day. However, I could not identify the root cause quickly. Since it was almost the end of the workday, we decided not to spend too much more time investigating. Instead, we rolled back the changes from the pull request. The service started successfully, and we planned to investigate further the next day.
+
+### Follow-up Investigation
+
+Today, I realized how powerful AI can be as a tool. I provided the project context and pasted the error logs into an AI tool, which helped identify the root cause and suggest a solution.
+
+The problem was a dependency version conflict. Two different packages depended on different versions of the same transitive dependency. Maven selected the version with the shorter dependency path, but that version did not contain some classes required by another package. As a result, class loading failed, which caused bean injection failures and ultimately prevented the application from starting.
+
+We reverted the relevant pull requests and abandoned the version upgrade, keeping the original version.
+
+### Result
+
+The service started successfully again and worked as expected.
+
+### Post-mortem
+
+Why did we not detect this startup issue locally or during unit and integration testing?
+
+The application only loaded the affected classes when it ran with the cloud profile. We used the local profile for local development and the integration profile for unit and integration tests. Because the issue only occurred with the cloud profile, we did not catch it earlier.
+
+## 3. Natural Version
+
+I want to keep writing a diary and focus on the events that matter most. For this entry, I planned to use STAR, but telling the story in chronological order felt more natural.
+
+Yesterday, our product service failed to start during deployment, blocking the pipeline at the development stage. Our releases go through development and testing before reaching production, so fortunately, production was unaffected and there was no business impact.
+
+I went through the logs and suspected the changes from the previous day, but I couldn't pinpoint the root cause right away. It was already close to the end of the workday, so we rolled back the changes to get the service running again and left the deeper investigation for today.
+
+Today, I shared the project context and error logs with an AI tool. It helped me track down a dependency version conflict: two packages pulled in different versions of the same transitive dependency, and Maven picked the one with the shorter dependency path. That version was missing classes another package needed, so class loading and bean injection failed, preventing the application from starting.
+
+We reverted the relevant PRs and kept the original dependency version. The service was back up and running.
+
+The main takeaway was why our earlier checks hadn't caught the problem. The affected classes were only loaded under the cloud profile, while local development and our unit and integration tests used different profiles. That meant those checks never exercised the startup path that failed in the cloud.
+
+AI was a huge help in this investigation. The incident also highlighted a gap in our test coverage: we need a way to check startup under the cloud profile before deployment.
+
+## 4. Comments and Useful Words and Phrases
+
+### Writing Feedback
+
+- **Your explanation has a clear cause-and-effect chain:** a dependency conflict led to missing classes, which caused startup failures and blocked deployment. Keep that structure.
+- **Chronological order works well for a diary.** STAR is more useful when you want to highlight your contribution in an interview or work summary. For STAR, use: **Situation** — deployment was blocked; **Task** — restore the service and find the cause; **Action** — review logs, roll back changes, and investigate with AI; **Result** — restore the service and identify the testing gap. Your original “Task” section mainly describes actions, not the goal.
+- **Make the timeline explicit.** “Yesterday” and “today” clarify when the rollback and follow-up investigation happened.
+- **Keep the technical distinction clear.** “Failed to start” is more precise here than “crashed,” which can suggest the service stopped after it was already running. “Transitive dependency” is more accurate than “sub-package.” Maven generally selects the nearest dependency, not necessarily the newest version.
+- **Separate observations from recommendations.** The natural version's final testing suggestion is a proposed improvement, not something you said the team had already implemented. AI can help identify a likely cause, but its explanation should still be checked against logs, the dependency tree, and actual startup behavior.
+
+### Key Corrections
+
+| Original wording | Better expression | Note |
+| --- | --- | --- |
+| only update improtant things | focus on important events | More natural when describing what to include in a diary. |
+| The luck of unfortunate | Fortunately / The silver lining was that… | Introduces a positive aspect of a bad situation. |
+| it don't affect our production environment | it did not affect production | Use past tense for the incident. |
+| no any business impact take place | there was no business impact | A concise, professional expression. |
+| I think it related to our codes change yesterday | I suspected it was related to the previous day's code changes | “Code” is normally uncountable; “code changes” is natural. |
+| almost reach out the time off work | it was almost the end of the workday | “Reach out” means contact someone, not approach a time. |
+| we don't take too much efforts | we decided not to spend much more time investigating | “Effort” is usually uncountable in this context. |
+| AI is real a supperpower tool | AI is a really powerful tool | “AI feels like a superpower” is a more expressive alternative. |
+| a version incompatible issue | a dependency version conflict | Names this technical problem precisely. |
+| two different package bring… | two different packages pulled in… | “Pull in” is common when discussing dependencies. |
+| finally result in application startup failed | ultimately caused the application to fail to start | Use “cause + object + to + verb.” |
+| quit the version upgrade | abandon the upgrade / stick with the original version | “Quit” is not natural for canceling a dependency upgrade. |
+| The service resratrup again and work well | The service started successfully and worked as expected | Clear and natural technical wording. |
+| the application initial the class | the application loaded the classes | “Load” is appropriate for the class-loading issue described here. |
+| catch it in early phase | catch it earlier / detect it at an earlier stage | Both are natural ways to describe early detection. |
+
+### Useful Phrases for This Scenario
+
+- **Block the deployment pipeline:** “The startup failure blocked the deployment pipeline.”
+- **Fail to start:** “The application failed to start under the cloud profile.”
+- **Production was unaffected:** “Fortunately, production was unaffected.”
+- **Pinpoint the root cause:** “I couldn't pinpoint the root cause right away.”
+- **Roll back the changes:** “We rolled back the changes to restore the service.”
+- **Restore service first, investigate afterward:** “Our priority was to restore service first and investigate afterward.”
+- **Pull in a transitive dependency:** “Both packages pulled in different versions of the same transitive dependency.”
+- **Back up and running:** “After the rollback, the service was back up and running.”
+- **Slip through our tests:** “The issue slipped through our tests because they used a different profile.”
+- **A gap in test coverage:** “The incident exposed a gap in our test coverage.”
+- **Catch the issue earlier:** “A cloud-profile startup check could help us catch the issue earlier.”
+- **The main takeaway:** “The main takeaway was that our tests didn't cover the cloud-profile startup path.”
+
+### A Concise Work Update
+
+“The service failed to start during deployment because of a transitive dependency version conflict. We rolled back the changes, and the service is now running normally. Production was unaffected. The issue only occurred under the cloud profile, so our local and integration checks did not catch it. A possible next step is to add startup validation for that profile.”
+
+## 5. Word Comparisons — 词语辨析
+
+### Summary / 总结
+
+- **happen / occur**：描述事情“发生”；happen 更日常，occur 更正式，常用于技术描述。
+- **take place**：常描述活动“举行、开展”，但也可以表示事情“发生”，并不限于计划好的活动。
+- **run into**：强调某人意外“遇到”问题、困难或熟人。
+- **come across**：强调偶然“发现、看到”信息或事物，也可以表示偶遇某人。
+- **quit / abandon**：quit 常指停止做某事或离职；abandon 常指放弃计划、项目或尝试。
+- 升级场景要区分：**abandon**（放弃）、**postpone**（推迟）、**revert**（撤销已经实施的升级）。
+
+### A. Happen / Occur / Take Place
+
+这三个表达都可以描述事件本身，但使用习惯不同。
+
+| Expression | 中文理解与用法 | Example |
+| --- | --- | --- |
+| happen | 发生；日常表达，适用于各种事情 | What happened? — 发生了什么？ |
+| occur | 发生；较正式，常用于错误、故障等技术描述 | An error occurred during deployment. — 部署过程中发生了错误。 |
+| take place | 举行、开展；常用于会议、婚礼、培训等活动，也可表示发生 | The meeting will take place tomorrow. — 会议明天举行。 |
+
+**过去式：** happen → happened；occur → occurred；take place → took place。
+“Occurred” 是 “occur” 的过去式，不是另一个不同的词。
+
+#### How to Understand “Take Place” / 如何理解 take place
+
+可以先记成：**活动“举行”用 take place，事情“发生”用 happen。** 这是实用的入门规则，但不是绝对的一一对应。
+
+- The meeting takes place every Monday.
+  会议每周一举行。
+- The wedding will take place in Shanghai.
+  婚礼将在上海举行。
+- The training session took place yesterday.
+  培训昨天举行了。
+- The accident took place outside the office.
+  事故发生在办公室外面。
+  这里不能翻译成“举办”；日常交流中用 happened 更自然。
+
+**Take place 描述活动举行，不强调谁举办。** 如果强调举办者，可以用 hold：
+
+- The meeting will take place tomorrow. — 会议明天举行。
+- We will hold a meeting tomorrow. — 我们明天将召开一场会议。
+
+**语法注意：**
+
+- The meeting will take place tomorrow. ✅
+- The meeting will be taken place tomorrow. ❌
+- The meeting will be held tomorrow. ✅
+
+#### In My Diary / 在这篇日记中的用法
+
+- The deployment took place at 5 p.m.
+  部署在下午五点进行。只说明时间，不说明是否成功。
+- An error occurred during deployment.
+  部署过程中发生了错误。适合技术描述。
+- The issue only happened under the cloud profile.
+  问题只在使用 cloud profile 时发生。更日常的表达。
+
+“The error took place” 可以理解，但通常用 **“The error occurred”** 更自然。
+原文的 “no any business impact take place” 最好直接改成：
+
+> There was no business impact.
+> 没有业务影响。
+
+### B. Run Into / Come Across
+
+这两个表达描述的是**某人遇到或发现什么**，而不是事件本身发生。
+
+| Expression | 重点 | Example |
+| --- | --- | --- |
+| run into | 意外遇到；特别常用于问题、困难 | We ran into a dependency conflict. — 我们遇到了依赖冲突。 |
+| come across | 偶然发现、看到；常用于信息或事物 | I came across a useful explanation online. — 我在网上偶然看到一个有用的解释。 |
+
+两者都可以表示偶遇某人：
+
+> I ran into an old colleague. / I came across an old colleague.
+> 我偶遇了一位老同事。
+
+**对比记忆：**
+
+- An error occurred. — 一个错误发生了。（事件本身）
+- We ran into an error. — 我们遇到了一个错误。（我们的遭遇）
+- I came across an error in the logs. — 我偶然在日志中发现了一个错误。（我的发现）
+
+不能说 “We happened an error.”；可以说 “An error happened” 或 “We ran into an error.”
+正确拼写是 **come across**，过去式是 **came across**；run into 的过去式是 **ran into**。
+
+### C. Quit / Abandon
+
+| Expression | 中文理解与用法 | Example |
+| --- | --- | --- |
+| quit | 停止做某事、离职；常见于日常表达 | She quit her job. — 她辞职了。 |
+| quit + verb-ing | 停止某项活动或习惯 | He quit smoking. — 他戒烟了。 |
+| abandon | 放弃计划、项目或尝试；通常表示不再继续推进 | We abandoned the upgrade. — 我们放弃了这次升级。 |
+
+- We quit trying to fix it that evening.
+  那天晚上，我们不再尝试修复它。
+- We abandoned our attempt to fix it that evening.
+  那天晚上，我们放弃了修复它的尝试。
+
+**语法：** quit working ✅；quit to work ❌（如果想表达“停止工作”）。
+
+#### Choose the Right Word for an Upgrade / 升级场景如何选词
+
+- **We abandoned the upgrade.** — 我们决定不再推进这次升级。
+- **We postponed the upgrade.** — 我们推迟了升级，计划以后再做。
+- **We reverted the upgrade.** — 我们撤销了已经实施的升级，恢复原来的版本。
+- **We stopped working on the upgrade.** — 我们停止了升级相关工作，可能只是暂时停止。
+
+原文 “quit the version upgrade” 不自然。如果强调放弃升级计划，可以写：
+
+> We abandoned the upgrade and kept the original version.
+> 我们放弃了升级，保留原来的版本。
+
+如果强调撤销已经提交的变更，可以写：
+
+> We reverted the relevant PRs to restore the original dependency version.
+> 我们撤销了相关 PR 的变更，恢复了原来的依赖版本。
+
+
+
+
+
+
