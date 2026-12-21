@@ -1,0 +1,72 @@
+
+
+1. I don't want to write a diary everyday, becaseu I will spend some time with family and my boddies.
+I will wirite it if I have a free time on the weeken.
+
+2. somethis I want to startup my own business, but I don't know and find a industry to try it.
+if we don't know the future, we just keep running and moving. keep improving ourself. we may comme corss a luck things.
+
+3. I learn some new phase with ai when I drving my car , I just have a good conversation with ai .
+suck as:
+go on 
+go ahead
+interrupt resume
+circle back
+loop back
+continue to do something and continue doing something
+it 's very useful in our daily conversation.
+
+3. My daughter had a severe cold. no fever but heavy in sneeze and nose stuffy and runny nose。
+1.runny nose
+2.stuffy nose
+3.sometimes will sneeze
+
+and I take her to hospital to check again.
+
+4. I buy some new clothes. it's inner clothes. I can take off the outer clothes in the office with hot air condition。
+
+I should talk about more topic about my job or work in english intead of my daily life.
+that is where I should focus more.
+
+today my project update in stand-up.
+
+
+1.The compliance check already passed in Product, Allowance Tempate , Tenant Seperation Util in sirius system.
+I have already double check it before our meeting started. So I move the task into for review stage.
+I am going to upgrade the UCL Serve which I did it before  stucked by pipeline. now the pipeline already fixed。so I will continue to do it.( in this situation
+ should I use ‘continue’)?
+
+that's all from my side.
+
+
+next: I will share how to fix security issue to meet the compliance check.
+
+
+ our some backend service will regular scan our third party dependency of java spring-boot service.
+
+if the pakcage includes some vulnerable issue our service will flag it as [security issue] with some score base on the severity of vulnerable.
+
+we can review and assess scanning report in svm system.
+
+each item of scaning report has due date. we must finised our assessment before due date. if we don't the sirius system will mark the compliance as not compliance.
+
+in previous, we don't konw how the SVM system work
+
+in my understand.
+
+The scaning report already tell us some key point:
+1. which package include vulnerable issue.
+2. what kind of vulnerable issue package facing with unique identification.
+3. which version already fixed it.
+4. due date that we should finised our assement. if we cannot finiseed before due date. the sirius will mark our application as not compliance.
+
+those actions may will can take base on my understanding.
+
+1.upgrade the package which declare explicit version in pom instead of managed by parent pom into greater or euqal that version which already fixed the vulnerable issue. 
+
+from my understand, it's only way we can do to fix it ,
+becase we cannot directly fix vulnerable codes in third party. that is not recomend way to handle this kind of issue or it's not our ownership. what we can to is report it.
+
+2.if no fixed version available we should mark it as won't fixed in svm system with remark: waiting for a fixed version to upgrade in next time.
+
+
