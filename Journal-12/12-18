@@ -422,7 +422,7 @@ Quick understanding: Uneven = not balanced or consistent, depending on context.
  outcome-oriented
 
  coordinate 
- 
+
  Coordinate is usually a verb meaning organize people or activities so they work well together.
 - “She coordinates the project.”  
 = She organizes its different parts.
@@ -436,7 +436,9 @@ Quick distinction:
 Cooperate = work together.  
 Coordinate = organize how you work together.
 
- cross-domain cross-team cross
+ cross-domain 
+ cross-team 
+ cross-function
 
  formation
 
@@ -455,7 +457,29 @@ discovery is lightweight ceremony but real engineering
 
 joint
 
+Joint can be an adjective or a noun.
+1. Shared or done together (adjective)
+- “We made a joint decision.”  
+= We decided together.
+- “They launched a joint project.”  
+= Both groups are involved.
+- “This is our joint responsibility.”  
+= We share responsibility.
+2. A place where parts connect (noun)
+- “The joint between the two pipes is leaking.”
+- “My knee joint hurts.”
+Quick understanding: In business, joint usually means shared or involving two or more people or groups.
+
 spikes
+
+Spikes is the plural of spike. In business or technology, it usually means sudden, sharp increases.
+- “We saw spikes in traffic.”  
+= Traffic rose sharply for short periods.
+- “There were spikes in CPU usage.”
+- “Sales spiked after the announcement.” (verb)
+In software development, a spike can also mean a short investigation or experiment to answer a technical question.
+- “Let’s do a spike to test whether this approach works.”
+Literal meaning: sharp, pointed objects, such as the spikes on a fence.
 
 competing
 
@@ -467,12 +491,41 @@ overload
 
 safeguard & fallback
 
-renewal retention agent
+renewal
+Renewal (noun) means extending something so it continues, or making it fresh or strong again.
+1. Extending validity
+- “My subscription is due for renewal.”  
+= It needs to be extended for another period.
+- “The contract renewal is next month.”
+2. A fresh start or improvement
+- “The city has plans for urban renewal.”  
+= Improving old or neglected areas.
+- “The break gave her a sense of renewal.”  
+= She felt refreshed.
+Related verb: renew  
+“I need to renew my passport.”
+
+retention 
+
+agent
 
 land 
 
 land on
 
+Land
+- Ground or an area of earth: “They bought some land.”
+- Arrive on a surface: “The plane landed safely.”
+- Successfully get something: “She landed a job.”
+Land on
+1. Literally: come down onto something
+- “The bird landed on the roof.”
+2. Figuratively: settle on an idea or decision
+- “After discussing several options, we landed on a simple design.”  
+= We chose that design.
+Quick distinction:  
+- Land a deal = successfully get a deal.
+- Land on a solution = choose a solution.
 
 
 
