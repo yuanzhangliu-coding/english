@@ -20,3 +20,95 @@ I will ask someone colleagues who familiar with UCL service for help.
 
 6. we should learn some words and pharse from AI polished version and suggestion.
 
+7. gpt-astra consume tokens more than other ai modles。 it's beyond my image. I reached the maximum consumption of today.
+
+
+---
+
+# English Review
+
+## 1. Original version
+
+Your original entries are preserved unchanged above.
+
+## 2. Corrected and polished version
+
+1. Write a new diary entry and keep reviewing previous entries.
+
+2. Keep our expressions simple and clear. We don't need to translate word for word.
+
+3. I have already finished coding, and I am going to review and test the code changes myself. Since I am not familiar with how the UCL service works, I will ask colleagues who are familiar with it for help to ensure that my changes are free of bugs.
+
+4. To ensure that my code changes are high-quality and free of bugs, I am going to review and test them myself. I will also ask someone familiar with UCL to show me how to test them in a local environment. After completing these steps, I will ask a code reviewer to review my changes.
+
+5. To ensure that my code changes are high-quality and free of bugs, I am going to review and test them myself. I also want to make sure they work well in the development, test, and production environments without blocking deployments or negatively affecting the business. I will ask someone familiar with UCL to show me how to test the changes locally. After completing these steps, I will ask a code reviewer to review my changes.
+
+6. We should learn useful words and phrases from the AI's polished versions and suggestions.
+
+7. GPT-Astra consumes more tokens than other AI models. The amount was beyond what I had imagined. I reached my daily usage limit today.
+
+## 3. Natural version
+
+1. Write a new journal entry and keep revisiting earlier ones.
+
+2. Keep it simple and clear—there's no need to translate word for word.
+
+3. I'm done with the coding. Next, I'll review and test my changes. I'm not very familiar with UCL, so I'll ask a colleague who knows it well to help me check for bugs.
+
+4. I'll review and test my changes first to make sure they're reliable. I'll also ask a colleague familiar with UCL to walk me through testing them locally. Once that's done, I'll request a code review.
+
+5. I'll review and test my changes to make sure they work as expected across dev, test, and production without blocking deployments or disrupting business operations. Since I'm not very familiar with UCL, I'll ask a colleague to walk me through local testing. Once I've finished those checks, I'll request a code review.
+
+6. We should pick up useful words and phrases from the AI's rewrites and feedback.
+
+7. GPT-Astra uses way more tokens than other AI models. I didn't expect it to use so many—I hit my daily limit today.
+
+## 4. Comments and useful words or phrases
+
+### Entry 1: Journaling and review
+- "Write a journal entry": a natural way to describe writing about your day. "Write a new diary" can sound like starting an entirely new diary.
+- "Revisit earlier entries": read older entries again to reflect or learn.
+- Example: "I want to write every day and revisit earlier entries to track my progress."
+
+### Entry 2: Clear expression
+- "Keep it simple and clear": a useful reminder for both writing and speaking.
+- "Translate word for word": translate each word directly rather than expressing the meaning naturally.
+- Example: "Focus on the meaning rather than translating word for word."
+
+### Entry 3: Finishing work and asking for help
+- "I'm done with the coding": a conversational way to say the coding is finished.
+- "Be familiar with": know or understand something. Say "I am not familiar with," not "I not familiar with."
+- "A colleague who knows it well": a natural way to describe someone with relevant knowledge.
+- "Check for bugs": look for problems. "Free of bugs" and "bug-free" are correct; "free-bugs" is not.
+- Example: "The coding is done. I'll test my changes and ask a teammate for help with UCL."
+
+### Entry 4: Testing and code review
+- "Ensure that": make sure something happens or is true. Use "ensure" for quality; "assure" usually means reassuring a person.
+- "Walk me through": explain or demonstrate a process step by step.
+- "Test locally": test in a local environment.
+- "Request a code review": a standard workplace phrase.
+- "Code" is usually uncountable in this context: say "review my code" or "review my changes," not "review my codes."
+- Example: "Could you walk me through how to test this locally?"
+
+### Entry 5: Deployment and business impact
+- "Work as expected": behave correctly.
+- "Across dev, test, and production": in all three environments.
+- "Block deployments": prevent deployments from proceeding.
+- "Disrupt business operations": interfere with normal business activity.
+- "Avoid negative business impact": clearer than "won't affect any business impact."
+- Comment: I assumed "pod" meant "prod" (production). If you meant a Kubernetes pod, use "in Kubernetes pods" instead.
+- Comment: Testing helps build confidence, but it cannot guarantee that code has no bugs. "Check for bugs" or "make sure the changes work as expected" is often more realistic than "ensure the changes are bug-free."
+- Example: "I want to make sure these changes won't block deployments or disrupt business operations."
+
+### Entry 6: Learning from AI feedback
+- "Pick up useful phrases": learn expressions through exposure and practice.
+- "Put feedback into practice": actively use what you learn.
+- Spelling: "phrases," not "pharse."
+- Example: "I'll pick a few useful phrases from the feedback and use them in my next entry."
+
+### Entry 7: Unexpected token usage
+- "Consume tokens" is technical; "use tokens" is more conversational.
+- "More than I expected": a natural way to express surprise about an amount.
+- "Hit my daily limit": reach the maximum allowed usage for the day.
+- "Beyond my imagination" is grammatical, but it sounds too dramatic here. "I didn't expect it to use so many tokens" fits better.
+- Example: "It used far more tokens than I expected, and I hit my daily limit."

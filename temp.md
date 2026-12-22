@@ -23,6 +23,6 @@ recent topic I pland to do it?
 3.nature version
 4.write down your comments or good words or phase to express it in that scenario.
 
-and write it into file.
+and write it into original file.
 
 My honest assessment: your ideas are stronger than your English accuracy. Focus on clear, correct sentences—you don’t need fancy vocabulary to write a good diary.
