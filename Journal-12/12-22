@@ -1,0 +1,20 @@
+1.write the new diary and keep reviewing the previous.
+
+2.let our expression simple and clear, don't need translate it words by words.
+
+3.I have already finised my coding, 
+I am going to review and test the code changes by myself. 
+Since I not familiar with how the UCL service work.
+I will ask someone colleagues who familiar with UCL service for help.
+ make sure my code changes free-bugs.
+
+
+4.To assure my code changes is high quality and free-bugs. 
+  I am going to review and test it by myself. also I will ask someeone who familiar with UCL for help to teach me how test it in local environment.
+  after I finished above things, I invite code reviewer to review my codes.
+
+
+5. to assure my code change is high quanlity and free-bugs.I am going to review and test it by myself.
+   to assure my code change work well in dev,test,pod environment which won't block any deployment and won't affect any business impact. I also ask someeone who familiar with UCL for help to teach me how test it in local environment.
+   after I finished above things, I invite code reviewer to review my codes.
+
