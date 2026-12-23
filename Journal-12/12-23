@@ -1,0 +1,103 @@
+
+1. one most happy thing is salary is arriving my account.
+
+2. we figure out the difference between ui5.yml and manifest.json
+
+The configuration on the ui5.yml file is used to define some params and flogs or settings for UI5 tooling.
+
+The UI5 toolings are used to build and serve ui5 application in local environment.
+
+the manifest.json is used to define some property or dependency about the application.
+
+it help our to describe our application.
+
+
+update in stand-up.
+
+Yesterday i already finished the self test for UCL servie upgrade. the service can work well in local environment.
+and the pakcage building and unit test still work well on pipeline process. The code reviewer on vacation. 
+I intive other teammate to review my code changes. Today I continue with code coverage incremental task where I left off.
+
+That's all from me.
+
+
+## 1. Original version
+
+The original entry above has been preserved exactly as written.
+
+## 2. Corrected and polished version
+
+### Journal
+
+1. One of the things that makes me happiest is seeing my salary deposited into my account.
+
+2. We figured out the difference between ui5.yml and manifest.json.
+
+The configuration in ui5.yml defines parameters, flags, and settings for UI5 tooling. UI5 tooling is used to build and serve UI5 applications in a local environment.
+
+The manifest.json file defines application properties and dependencies. It helps us describe and configure our application.
+
+### Stand-up update
+
+Yesterday, I finished self-testing the UCL service upgrade. The service works well in my local environment, and the package build and unit tests also pass in the pipeline.
+
+The code reviewer is on vacation, so I asked another teammate to review my changes. Today, I'll pick up where I left off on the task to improve code coverage.
+
+That's all from me.
+
+## 3. Natural version
+
+### Journal
+
+1. Getting paid is definitely one of the highlights of my day!
+
+2. We cleared up the difference between ui5.yml and manifest.json. Basically, ui5.yml configures the UI5 tooling we use to build and serve the app locally, while manifest.json describes the app itself, including its settings and dependencies.
+
+### Stand-up update
+
+Yesterday, I wrapped up testing the UCL service upgrade. Everything works locally, and the build and unit tests are passing in the pipeline.
+
+My reviewer is on vacation, so I've asked another teammate to take a look at my changes. Today, I'll continue working on improving code coverage from where I left off.
+
+That's it from me.
+
+## 4. Comments and useful words and phrases
+
+### Talking about getting paid
+
+- "My salary was deposited into my account." — A clear, neutral way to describe receiving your salary.
+- "My paycheck hit my account." — A casual, natural way to say the money arrived.
+- "It's payday!" — A short, cheerful expression for the day you get paid.
+- "One of the things that makes me happiest is ..." — Use this instead of "one most happy thing." After "one of," use a plural noun: "one of the happiest moments."
+
+### Explaining technical differences
+
+- "We figured out the difference between A and B." — We came to understand how they differ.
+- "We cleared up the difference between A and B." — We resolved confusion about them.
+- "A configures the tooling, while B describes the application." — "While" makes the contrast clear and concise.
+- "Build and serve the app locally." — More concise than "build and serve the application in a local environment."
+- "Parameters," "flags," "settings," and "dependencies" are useful technical terms. In polished writing, prefer "parameters" to "params."
+- "It helps us describe our application." — Use "helps" with "it," and "us" rather than "our" after "helps."
+- Check the actual filename in your project: UI5 projects commonly use "ui5.yaml." The versions above retain your original "ui5.yml."
+
+### Giving a stand-up update
+
+- "I finished testing ..." / "I wrapped up testing ..." — Both express completion; "wrapped up" sounds more conversational.
+- "The build and unit tests are passing in the pipeline." — Use "pass" for tests rather than "work well."
+- "My reviewer is on vacation, so I've asked another teammate to review my changes." — Clearly explains the situation and the action you took.
+- "Could you take a look at my changes?" — A friendly way to ask a teammate for a review.
+- "I'll pick up where I left off." — I'll resume at the point where I stopped.
+- "I'll continue working on improving code coverage." — A natural way to describe your next task. If the task specifically concerns coverage for new or changed code, use "I'll continue working on incremental code coverage."
+- "That's all from me." / "That's it from me." — Both are natural ways to end your update.
+
+### Overall comments
+
+Your stand-up update already has a useful structure: completed work, validation results, review status, and today's plan. Keep that structure and use short sentences to make it easy to follow.
+
+Watch these spelling corrections: "flogs" → "flags," "servie" → "service," "pakcage" → "package," and "intive" → "invite." In this context, "asked another teammate" sounds more natural than "invited another teammate."
+
+Always capitalize "I." For yesterday's completed work, "Yesterday, I finished ..." is usually enough; you do not need "already."
+
+## 5. Additional pipeline update
+
+The unit tests and integration tests passed in the pipeline, and Maven built the package successfully. Every step in the GitHub pipeline worked well.

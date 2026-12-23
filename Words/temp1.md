@@ -181,3 +181,82 @@ Remember:
 https://mp.weixin.qq.com/s/D8uDaOho7UAXAH6itq__Tg
 
 
+100.partnership n. 合作关系
+We formed a partnership. 我们建立了合作关系。
+
+97.signatory n. 签署人
+Both signatories agreed. 双方签署人都同意了
+
+93.penalty n. 罚款
+There's a penalty for delay. 延迟有罚款。
+
+94.breach n. 违约
+It's a breach of contract. 这是违约。
+
+91.quotation n. 报价
+Please send a quotation. 请发报价单。
+
+92.warranty n. 保修
+The product has a warranty. 产品有保修。
+
+88.clause n. 条款
+Read the contract clause. 阅读合同条款。
+
+89.terms n. 条款、条件
+The terms are acceptable. 条款可以接受。
+
+76.expansion n. 扩张
+Expansion into Asia is planned. 计划向亚洲扩张
+
+70.efficiency n. 效率
+We improved efficiency. 我们提高了效率。
+
+65.shipment n. 装运、货物
+The shipment arrived today. 货物今天到了。
+
+60.inventory n. 库存
+Inventory is running low. 库存快没了。
+
+61.logistics n. 物流
+Logistics costs are rising. 物流成本在上升。
+
+57.redundancy n. 裁员
+There were redundancies. 公司进行了裁员。
+
+
+55.appraisal n. 评估、考核
+Annual appraisal is coming. 年度考核要来了。
+
+56.morale n. 士气
+Staff morale is high. 员工士气高涨。
+
+44.depreciation n. 折旧
+Depreciation affects profits. 折旧影响利润。
+
+.liability n. 负债
+Liabilities remain high. 负债仍然很高。
+
+39.balance sheet 资产负债表
+Review the balance sheet. 查看资产负债表。
+
+36.expense n. 费用
+Travel expenses are reimbursed. 差旅费可报销。
+
+
+3.niche n. 细分市场
+We found a niche market. 我们找到了一个细分市场。
+
+2.venue n. 场地
+The venue has been changed. 场地变了。
+
+7.adjourn v. 休会
+The meeting was adjourned until next week. 会议休会至下周。
+
+8.circulate v. 传阅
+Please circulate the document to all staff. 请把文件传阅给全体员工。
+Circulate /ˈsɜːr.kjə.leɪt/ (verb) means to move around or spread among people or places.
+- Move through a system: “Blood circulates through the body.”
+- Spread information: “Rumors circulated about his resignation.”
+- Share something with several people: “Please circulate the report to the team.”
+Common phrases: circulate air, circulate a memo, circulate rumors.
+Related noun: circulation.
