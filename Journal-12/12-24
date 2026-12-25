@@ -26,7 +26,6 @@ we received an cross site request forgery alert from our security sacn system.
 
   because our backend service is an staless service. we don't rely on cookie to do authentication. we use mutual TLS. no cookie . no session. no login in.
 
-
 2.fake opportunity.
 
 manager try to maintain a fair environment in public meeting. she offer us a new challenge and opportunity.
