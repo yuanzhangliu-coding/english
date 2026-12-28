@@ -4,4 +4,13 @@
 
  update in stand-up
 
+ 1. There are two comments from code reviewer still in fixing.
+
+ 2. There are two compliance issue in sirius system. 
+ the one is about sirius system self. 
+ because the eorror message is so clear： failed to process xx event， please contact OSC support.
+ for this error. we just waiting for sirius to fix it, it's not related to our application. we don't need to do anything.
+ another is about ip policy. I don't know to handle it , I am going ask oversea teammate for help in this afternoon.
+
+okay.that's all my update.
 
