@@ -1,3 +1,5 @@
+## 1. Original version
+
  Everyday, I will reserve some time to personal growth.
 
  You must know or familiar with english words around the environment which you want to describe.
@@ -24,3 +26,87 @@ in today's work
 
 okay.that's all my update.
 
+## 2. Corrected and polished version
+
+Every day, I will set aside some time for personal growth.
+
+You need to know or be familiar with the English words related to the environment you want to describe.
+We do not just describe things; we also express ideas, emotions, reactions, and our own opinions.
+
+Today's work
+
+1. Review and approve a colleague's pull request.
+2. Commit a dummy change to the pom.xml file to trigger another security scan and regenerate the report.
+3. Address the review comments and run a test with help from a colleague who is familiar with the UCL service.
+
+Stand-up update
+
+1. I am still addressing two comments from the code reviewer.
+2. There are two compliance issues in the Sirius system.
+
+The first issue is with Sirius itself. The error message is clear: “Failed to process xx event. Please contact OSC support.”
+We are waiting for the Sirius team to fix this issue. It is not related to our application, so no action is needed on our side.
+
+The second issue is related to the IP policy. I am not sure how to handle it, so I will ask a teammate overseas for help this afternoon.
+
+That's all for my update.
+
+## 3. Natural version
+
+Personal reflection
+
+I want to make time for personal growth every day.
+
+To describe a situation well in English, I need to learn the vocabulary that fits the context. Communication is not just about describing things; it is also about expressing ideas, feelings, reactions, and opinions.
+
+Today's tasks
+
+1. Review and approve my colleague's PR.
+2. Make a dummy change to pom.xml to rerun the security scan and generate an updated report.
+3. Address the review feedback and test the changes with help from a colleague who knows the UCL service well.
+
+Stand-up update
+
+I'm still working through two review comments.
+
+There are also two compliance issues in Sirius. The first appears to be on the Sirius side. The error message says, “Failed to process xx event. Please contact OSC support.” We're waiting for the Sirius team to resolve it. It doesn't seem to be related to our application, so there's nothing for us to do at this point.
+
+The second issue is related to the IP policy. I'm not sure how to proceed, so I'll reach out to a teammate overseas this afternoon for guidance.
+
+That's all from me.
+
+## 4. Comments and useful words and phrases
+
+Personal growth and expressing yourself
+
+- “Every day” means each day. “Everyday” is an adjective meaning ordinary, as in “everyday vocabulary.”
+- “Set aside time for” or “make time for” is more natural than “reserve time to”: “I set aside time for personal growth every day.”
+- Use “be familiar with,” not just “familiar with,” after “need to”: “I need to be familiar with the relevant vocabulary.”
+- “Vocabulary that fits the context” means words appropriate for a particular situation.
+- Useful phrase: “I want to express myself more clearly, not just describe what happened.”
+- Spelling: “English,” “idea,” “emotion,” and “error.” “Familiar” means knowing something well; “family” means relatives.
+
+Code reviews and testing
+
+- “A colleague's pull request” shows whose pull request it is.
+- “Address the review comments” means respond to the feedback and make any necessary changes. It sounds more natural than “fix the comments,” because you usually fix the code, not the comments themselves.
+- “Work through the review feedback” emphasizes making progress on the review items.
+- “With help from a colleague” is natural; avoid “under the colleague help.”
+- “Rerun the security scan” is a concise way to say “trigger security issue scanning again.”
+- “Regenerate the report” refers to producing a new report. “Reporting” usually refers to the broader process or activity.
+- Example: “I'm addressing the remaining review comments and will test the changes with a colleague who knows UCL well.” Use “will” only if the testing is planned rather than already underway.
+
+Stand-up updates and asking for help
+
+- “I'm still addressing two review comments” clearly describes work in progress.
+- “The issue is on the Sirius side” identifies which system is affected. Use “appears to be” if the cause has not been confirmed.
+- “No action is needed on our side” is a professional way to say your team does not need to make changes.
+- “We're waiting for the Sirius team to resolve it” clearly identifies the dependency.
+- “I'm not sure how to proceed” is a natural way to explain that you need guidance.
+- “Reach out to someone for guidance” means contact someone for advice or help.
+- Say “this afternoon,” not “in this afternoon.” “A teammate overseas” is more natural than “an oversea teammate.”
+- “That's all from me” is a concise, natural way to finish a stand-up update.
+
+Overall comment
+
+Your main points are understandable, especially the distinction between an issue outside your application and an issue where you need help. For a clearer stand-up update, organize each item around its current status, any blocker or dependency, and the next step. The natural version uses cautious wording about the Sirius issue because an error message alone may not confirm the root cause. Keep the exact system name and error message when sharing the update at work.
