@@ -1,3 +1,4 @@
+# 1. Original version
 
 two things
 
@@ -50,4 +51,158 @@ Why do I call it as an fake opportunity and feak fair.
  manager already set personal preference up.
  我想表达 内定：内定用英文怎么表达合适呢？
 
- forgery vs fake.
+  forgery vs fake.
+
+---
+
+# 2. Corrected and polished version
+
+Two things were on my mind today.
+
+## 1. A security issue: cross-site request forgery
+
+Today, I continued working on a security issue. Our security scanning system flagged a potential cross-site request forgery (CSRF) vulnerability.
+
+### What is cross-site request forgery?
+
+Imagine there are two websites, A and B. Website A is a legitimate website that you use regularly, while website B is malicious.
+
+When you log in to website A with your username and password, the site may issue a session cookie. Your browser can then send that cookie with subsequent requests to A to identify your authenticated session.
+
+I won't go into the details of cookies, how they work, or why HTTP is a stateless protocol here.
+
+However, there is one point I want to clarify: website B generally cannot directly read website A's cookies because of browser security protections. It does not need to read them to attempt a CSRF attack, though. B can cause your browser to send a request to A, and the browser may automatically attach A's cookies, depending on the cookie settings and the request context. If A accepts the request without adequate CSRF protection, an unwanted action could be performed on your behalf.
+
+### Why I believe the alert is a false positive
+
+Our backend service is stateless. We do not use cookies for authentication; instead, we use mutual TLS (mTLS). We have no cookie-based sessions or login flow.
+
+These details suggest that the cookie-based attack described by the scanner may not apply to our service. However, being stateless and not using cookies do not, by themselves, prove that a service is immune to CSRF. We still need to verify whether a browser could automatically send authenticated requests using a client certificate and whether the relevant endpoints have appropriate protections.
+
+## 2. An opportunity that may not be genuine
+
+In a team meeting, my manager presented a new assignment as a challenge and an opportunity, while trying to give the impression that everyone would have a fair chance.
+
+The organization plans to select two colleagues from the Chengdu team in China to implement new features. The initiative is called “Home Port.”
+
+Why do I see it as both a challenge and an opportunity?
+
+### Challenges
+
+- We would work with people from other teams whose working styles may be unfamiliar to us.
+- We would need to coordinate across time zones, including with a teammate based in Germany.
+- English would become our working language, even though neither of us is a native English speaker.
+- We would need to perform well and deliver high-quality features on time.
+
+### Opportunities
+
+- We could grow significantly by taking on these challenges.
+- Instead of only practicing English in mock meetings with Doubao, we could use it in real workplace situations.
+- We could become more valuable to our home team.
+
+So why do I feel that the opportunity is not genuine and that the selection process is only fair on the surface? I suspect my manager already has particular people in mind, so the decision may have been made before the opportunity was announced.
+
+---
+
+# 3. Natural version
+
+Two things stood out to me today: a security alert and a supposedly fair opportunity at work.
+
+## A possible CSRF false positive
+
+I spent more time today looking into a security alert. Our scanner flagged a possible cross-site request forgery, or CSRF, vulnerability.
+
+Here's the basic idea. You're logged in to a legitimate website, A, and then you visit a malicious website, B. B tricks your browser into sending a request to A. Depending on the cookie settings and the type of request, your browser may include your login cookie automatically. If A doesn't have the right protections in place, it might treat that request as something you intentionally asked it to do.
+
+The important point is that B doesn't have to steal or read A's cookie. It just has to get your browser to send a request that carries your credentials.
+
+I think our alert may be a false positive because our backend doesn't use cookies or login sessions. It uses mTLS for authentication instead. Still, “no cookies” isn't enough to close the case: we need to check whether a browser could automatically authenticate using a client certificate and whether the flagged endpoints are actually exposed to this kind of attack.
+
+## A fair chance—or just for show?
+
+In a team meeting, my manager announced a new opportunity. Two people from our Chengdu team will be selected to work on new features as part of an initiative called “Home Port.” She made it sound like everyone would have a fair shot.
+
+The assignment sounds genuinely challenging. We'd be working with people from another team, adapting to different working styles, and coordinating with a teammate in Germany across time zones. We'd also be communicating in English, even though neither of us is a native speaker. On top of that, we'd be expected to deliver high-quality work on schedule.
+
+But that's also what makes it appealing. It would push us to grow and give us real opportunities to use English at work—not just practice in mock meetings with Doubao. It could also help us bring more value back to our home team.
+
+My concern isn't the assignment itself. It's whether the selection process is actually open. I get the impression that my manager has already decided who she wants to send. If that's the case, the announcement is more about appearing fair than giving everyone a genuine chance.
+
+---
+
+# 4. Comments and useful words and phrases
+
+## How to express “内定”
+
+There is no single English equivalent that fits every situation. For this scenario, these expressions work well:
+
+- **The decision has already been made.** — 已经内定了。Clear and direct; use it when you know the decision is final.
+- **I think she's already decided who to pick.** — 我觉得她已经内定好人选了。Natural for a private conversation, while making clear that this is your impression.
+- **She already has someone in mind.** — 她已经有意向人选了。Softer: it suggests a preference, not necessarily a final decision.
+- **The candidates were preselected.** — 人选提前选好了。“Preselected” can also describe a legitimate selection stage, so it does not automatically imply unfairness.
+- **It feels like a done deal.** — 感觉已经定下来了。Conversational; emphasizes that the outcome seems settled.
+- **The outcome seems predetermined.** — 结果似乎早就定好了。More formal and stronger.
+
+Best fit for your journal:
+
+> I get the impression that my manager has already decided who to select, and the announcement is just a formality.
+
+For a diplomatic workplace conversation:
+
+> Could you clarify the selection criteria and whether everyone still has a chance to be considered?
+
+## How to express “表面公平 / 假公平”
+
+- **The process is only fair on the surface.** — 流程只是表面上公平。
+- **It's more about appearing fair than being fair.** — 更像是在表现公平，而不是真正公平。
+- **The announcement seems to be just for show.** — 这个通知似乎只是做做样子。
+- **We weren't given a genuine chance.** — 我们并没有得到真正的机会。
+- **The selection process feels like a sham.** — 选拔流程感觉就是一场骗局/走过场。Strong and accusatory; better suited to a private journal than a work meeting.
+
+“Fake opportunity” is understandable, but your concern is really about the selection process, not whether the assignment exists. **“An opportunity that wasn't really open to everyone”** is more precise.
+
+## “Forgery” vs. “fake”
+
+- **Forgery** is usually a noun for creating or altering something to pass it off as authentic, such as a signature, document, or painting. Example: “The signature was a forgery.”
+- **Fake** can be an adjective, noun, or verb. It broadly describes something that is not genuine. Examples: “a fake document,” “The painting is a fake,” and “He faked an injury.”
+- **Cross-site request forgery** is a fixed technical term. Do not replace “forgery” with “fake.” The attack causes a request to be sent under a user's authenticated identity without their intent.
+- For an unfair selection process, use **“just for show,” “a sham,”** or **“a predetermined outcome,”** rather than “forgery.”
+
+## Useful expressions for this entry
+
+- **flag a potential vulnerability** — 标记一个潜在漏洞
+- **investigate a security alert** — 调查安全告警
+- **a false positive** — 误报
+- **automatically attach credentials** — 自动附带认证凭据
+- **rule out an attack scenario** — 排除一种攻击场景
+- **have a fair shot at something** — 有公平的机会争取某事
+- **take on a challenging assignment** — 接下一个有挑战性的任务
+- **coordinate across time zones** — 跨时区协作
+- **adapt to different working styles** — 适应不同的工作方式
+- **deliver high-quality work on time** — 按时交付高质量成果
+- **put my English into practice** — 把英语用到实际场景中
+- **bring more value to my team** — 为团队带来更多价值
+- **step outside my comfort zone** — 走出舒适区
+- **The announcement is just a formality.** — 通知只是走个形式。
+
+## Language notes
+
+- “an cross site request forgery alert” → **“a cross-site request forgery alert”**
+- “image there are two website” → **“imagine there are two websites”**
+- “protection machine” → **“security mechanism”** or **“browser security protections”**
+- “stateless HTTP status” → **“HTTP is a stateless protocol”**
+- “an staless service” → **“a stateless service”**
+- “pick up two colleague” → **“select two colleagues”**; “pick up” often means collect someone or something.
+- “work in different people” → **“work with different people”**
+- “both are not native speark” → **“neither of us is a native English speaker”**
+- “delivery a high quality feature in time” → **“deliver a high-quality feature on time”**; “deliver” is the verb, while “delivery” is the noun.
+- “growth up” → **“grow professionally”**; “grow up” usually refers to becoming an adult.
+- “Why do I call it as...” → **“Why do I call it...”**; “call” does not need “as” here.
+
+## Comments on the content
+
+Your explanation of CSRF contains an important insight: the malicious site does not necessarily need access to the cookie itself. Making that distinction explicit helps readers understand the attack.
+
+One technical caution: **statelessness is not a CSRF defense**, and **mTLS does not automatically rule out CSRF**. The assessment depends on whether browsers can automatically supply authentication, which endpoints are reachable, and what request-validation protections are in place. The revised versions therefore frame the false-positive conclusion as something to verify rather than an established fact.
+
+Your second topic is strongest when you separate the value of the assignment from the fairness of the selection process. **“The opportunity is real, but I question whether everyone has a fair chance”** captures that distinction well. When discussing someone else's motives, phrases such as **“I suspect,” “I get the impression,”** and **“it seems”** help distinguish your interpretation from a confirmed fact.
