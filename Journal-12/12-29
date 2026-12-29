@@ -1,4 +1,4 @@
-
+## 1. Original version
 
 1. progress update.
 
@@ -23,6 +23,97 @@ here is my experience.
 
 4. reexpress it base on what you have learned，such as new words or pharse ect.
 
+## 2. Corrected and polished version
+
+### Progress update
+
+1. The Product and Allowance Service has passed the security compliance checks in Sirius. We committed a change that only added a blank line to the pom.xml file to generate a new report based on the latest code changes.
+
+2. I addressed all the review comments, merged the pull request into the main branch, and successfully deployed the changes to the Cannery environment. With Christy's help, we completed all the self-tests successfully, so I moved the task to the “For Review” status.
+
+3. Today, I will resume the code coverage improvement task from where I left off a few days ago. I was previously blocked by a broken pipeline.
+
+That's all from my side.
+
+### My experience improving my English
+
+Recently, I have been trying to improve my English by keeping a diary.
+
+Here is my approach:
+
+1. Write about your work and everyday experiences in English.
+2. Ask AI to evaluate your writing, provide feedback, and suggest a corrected and polished version.
+3. Learn from the feedback and reflect on it.
+4. Express the same ideas again using what you have learned, such as new words or phrases.
+
+## 3. Natural version
+
+### Stand-up update
+
+1. The Product and Allowance Service has now passed the security compliance checks in Sirius. We added a blank line to pom.xml and committed the change to trigger a fresh report based on the latest code.
+
+2. I've addressed all the review feedback, merged the PR into main, and deployed the changes to the Cannery environment. With Christy's help, all the self-tests passed, and I've moved the task to “For Review.”
+
+3. Today, I'll pick up the code coverage work where I left off a few days ago. A broken pipeline was blocking my progress.
+
+That's all from me.
+
+### How I'm working on my English
+
+Lately, I've been keeping a diary in English to improve my writing. Here's the routine I follow:
+
+1. Write about my workday and everyday life in English.
+2. Ask AI for feedback and a corrected, polished version.
+3. Review the feedback and reflect on what I can improve.
+4. Rewrite the entry in my own words, putting the new vocabulary and phrases into practice.
+
+## 4. Comments and useful words and phrases
+
+### Overall feedback
+
+Your update clearly covers completed work, testing, task status, and your next step. That is a useful structure for a stand-up. Your English-learning routine also goes beyond simply reading corrections: rewriting helps you practice using what you have learned independently.
+
+The main areas to focus on are verb tenses, natural verb combinations, and sentence boundaries. Use the past tense for completed actions (“merged,” “deployed,” “moved”), the present perfect for recent results that matter now (“has passed,” “I've addressed”), and “will” for today's plan.
+
+### Useful phrases for work updates
+
+- **Pass the security compliance checks**: “The service has passed the security compliance checks.” Use “checks” or “assessment,” rather than “passed the security compliance.”
+- **Trigger a fresh report / regenerate the report**: “We committed a small change to trigger a fresh report.” A “report” is the output; “reporting” is the process.
+- **A blank-line-only change**: a change that only adds or removes blank lines. “We made a blank-line-only change to pom.xml to trigger the scan.”
+- **Address the review comments**: respond to review feedback through code changes, explanations, or discussion. “I've addressed all the review comments.”
+- **Merge the PR into main**: “I merged the PR into main after addressing the feedback.”
+- **Deploy the changes to an environment**: “We deployed the changes to the test environment.” Use the verb “deployed,” not the noun “deployment,” when describing what you did.
+- **With someone's help**: “With Christy's help, we completed the self-tests.” This is more natural than “with the Christy help.”
+- **Move the task to ‘For Review’**: “All the tests passed, so I moved the task to ‘For Review.’” Use your team's exact status label.
+- **Pick up where I left off**: resume something at the point where you stopped. “Today, I'll pick up the code coverage work where I left off.”
+- **Be blocked by something**: “I was blocked by a broken pipeline.” Alternatively: “The pipeline failure prevented me from making progress.”
+- **Improve code coverage**: more natural than “code coverage increment.” “I'm working on improving code coverage.”
+
+### Useful phrases for learning English
+
+- **Keep a diary / keep a journal**: “I've been keeping a diary in English.” Say “by keeping a diary,” rather than “through keeping writing a diary.”
+- **Write about work and everyday life**: “I write about my workday and everyday life.” “Work experience” can also refer to your professional background, so this wording is clearer for daily entries.
+- **Ask AI to evaluate my writing**: not “let the AI to assess it.” The pattern is “ask someone to do something.”
+- **Learn from the feedback and reflect on it**: use “learn from” and “reflect on.” “I learn from the corrections and reflect on my mistakes.”
+- **Put what I learn into practice**: actively use new knowledge. “I rewrite my entries to put what I've learned into practice.”
+- **Express the same idea in my own words**: “I try to express the same idea in my own words using new phrases.”
+
+### Specific corrections and terminology
+
+- Capitalize “I,” “English,” and people's names, such as “Christy.”
+- Spelling: “dinary” → “diary”; “dwon” → “down”; “pharse” → “phrase”; “ect.” → “etc.”
+- “Based on,” not “base on”: “a report based on the latest code changes.”
+- “All the self-tests,” not “the all self-test.”
+- “Because the pipeline was broken” is a complete clause. After “due to,” use a noun phrase: “due to a pipeline failure.”
+- I kept “Cannery” as your environment name. If you mean a staged rollout environment rather than a named internal environment, the usual term is **canary environment**.
+- I treated “Product and Allowance Service” as one service name. If these are two separate services, write “The Product and Allowance services have passed…” instead.
+
+### Practice sentences
+
+1. “I've addressed the review feedback, and the changes are ready for review.”
+2. “The pipeline failure blocked my progress, so today I'll pick up where I left off.”
+3. “With my colleague's help, I completed the tests and moved the task to ‘For Review.’”
+4. “I keep a journal in English and rewrite my entries to put new phrases into practice.”
 
 
 
