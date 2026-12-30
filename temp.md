@@ -1,6 +1,5 @@
 Great software comes from great teams, iterative processes, and deep understanding of the problem — not from any single tool or methodology.
 
-
 recent topic I pland to do it?
 
 1.Metric about agile software development。
